@@ -84,3 +84,8 @@ http://localhost:8080
 ├── package.json
 └── README.md
 ```
+
+## Observação
+
+Neste projeto não foi utilizada uma camada separada de `models`.  
+As definições de tabelas com Sequelize estão diretamente no arquivo de conexão (`database/db.js`), por se tratar de um projeto simples para fins de estudo.
