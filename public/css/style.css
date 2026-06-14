@@ -1,0 +1,16 @@
+body {
+  background-color: #ECEFF1;
+}
+
+nav a {
+  padding-left: 15px;
+  
+  #img-logo {
+    width: 30px;
+    aspect-ratio: 1/1;
+  }
+}
+
+#form-pergunta {
+  margin-top: 5vh;
+}
